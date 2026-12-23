@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://weyvaapp.com/sitemap.xml
