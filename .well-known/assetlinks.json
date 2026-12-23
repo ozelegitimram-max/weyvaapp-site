@@ -1,0 +1,11 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.rork.weyva",
+      "sha256_cert_fingerprints":
+        ["03:DF:1B:CB:C9:E5:A3:0B:78:DB:B6:9A:ED:83:60:1C:C1:18:EA:0C:AD:82:6E:88:BB:F6:66:37:AC:43:5B:9E"]
+    }
+  }
+]
