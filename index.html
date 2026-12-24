@@ -3,21 +3,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WEYVA – Do things together</title>
 <meta name="description" content="Bored? Write what you feel like doing and WEYVA matches you with people nearby who want the same thing. Free on Google Play, 22 languages, adults only (18+).">
 <meta name="theme-color" content="#0a0f24">
 <link rel="canonical" href="https://weyvaapp.com/">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="alternate" hreflang="en" href="https://weyvaapp.com/">
+<link rel="alternate" hreflang="de" href="https://weyvaapp.com/de/">
+<link rel="alternate" hreflang="fr" href="https://weyvaapp.com/fr/">
+<link rel="alternate" hreflang="es" href="https://weyvaapp.com/es/">
+<link rel="alternate" hreflang="it" href="https://weyvaapp.com/it/">
+<link rel="alternate" hreflang="nl" href="https://weyvaapp.com/nl/">
+<link rel="alternate" hreflang="pt" href="https://weyvaapp.com/pt/">
+<link rel="alternate" hreflang="sv" href="https://weyvaapp.com/sv/">
+<link rel="alternate" hreflang="pl" href="https://weyvaapp.com/pl/">
+<link rel="alternate" hreflang="ja" href="https://weyvaapp.com/ja/">
+<link rel="alternate" hreflang="ko" href="https://weyvaapp.com/ko/">
+<link rel="alternate" hreflang="tr" href="https://weyvaapp.com/tr/">
+<link rel="alternate" hreflang="x-default" href="https://weyvaapp.com/">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="WEYVA">
-<meta property="og:title" content="WEYVA – Someone nearby wants to do the same thing">
-<meta property="og:description" content="Write what you feel like doing. WEYVA matches you with people nearby who want the same thing. Free on Google Play.">
+<meta property="og:title" content="WEYVA – Do things together">
+<meta property="og:description" content="Bored? Write what you feel like doing and WEYVA matches you with people nearby who want the same thing. Free on Google Play, 22 languages, adults only (18+).">
 <meta property="og:url" content="https://weyvaapp.com/">
 <meta property="og:image" content="https://weyvaapp.com/assets/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"WEYVA – Plan, Match & Meet","operatingSystem":"Android","applicationCategory":"SocialNetworkingApplication","url":"https://weyvaapp.com/","installUrl":"https://play.google.com/store/apps/details?id=com.rork.weyva","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
-<title>WEYVA – Do things together</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "WEYVA – Plan, Match & Meet", "operatingSystem": "Android", "applicationCategory": "SocialNetworkingApplication", "inLanguage": "en", "url": "https://weyvaapp.com/", "installUrl": "https://play.google.com/store/apps/details?id=com.rork.weyva", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap">
@@ -155,6 +169,13 @@ footer{padding-block:56px 40px;color:var(--mist);font-size:.92rem}
   .qr{display:none}
 }
 @media (max-width:420px){.get{display:none}.badge img{height:52px}}
+
+.lang{border:0;overflow:visible}
+.lang select{appearance:none;-webkit-appearance:none;background:transparent;color:var(--mist);border:1px solid var(--line);border-radius:999px;font:700 .78rem var(--body);letter-spacing:.04em;padding:7px 28px 7px 12px;cursor:pointer;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 15px) 50%,calc(100% - 10px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+.lang select:focus-visible{outline:2px solid var(--copper);outline-offset:2px}
+.lang select option{color:#111;background:#fff}
+.langs-foot{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:14px;font-size:.82rem}
+.langs-foot a{color:var(--mist);text-decoration:none}.langs-foot a[aria-current]{color:var(--copper)}
 </style>
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}[hidden]{display:none!important}</style>
 </head>
@@ -162,17 +183,14 @@ footer{padding-block:56px 40px;color:var(--mist);font-size:.92rem}
 
 <header>
   <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="WEYVA"><img src="assets/icon-192.png" alt="" width="34" height="34">WEYVA</a>
+    <a class="brand" href="/#top" aria-label="WEYVA"><img src="/assets/icon-192.png" alt="" width="34" height="34">WEYVA</a>
     <nav class="links" aria-label="Main">
       <a href="#how" data-i="nav_how">How it works</a>
       <a href="#activities" data-i="nav_act">Activities</a>
       <a href="#safety" data-i="nav_safe">Safety</a>
       <a href="#faq" data-i="nav_faq">FAQ</a>
     </nav>
-    <div class="lang" role="group" aria-label="Language">
-      <button type="button" id="l-en" data-l="en" aria-pressed="true">EN</button>
-      <button type="button" id="l-tr" data-l="tr" aria-pressed="false">TR</button>
-    </div>
+    <div class="lang"><select id="langsel" aria-label="Language"><option value="en" selected>English</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="pt">Português</option><option value="sv">Svenska</option><option value="pl">Polski</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="tr">Türkçe</option></select></div>
     <a class="get play" href="https://play.google.com/store/apps/details?id=com.rork.weyva&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dheader" target="_blank" rel="noopener" data-i="get">Get the app</a>
   </div>
 </header>
@@ -185,13 +203,13 @@ footer{padding-block:56px 40px;color:var(--mist);font-size:.92rem}
         <h1 data-i="hero_h1" data-html>Bored? Someone nearby wants to do <em class="c">the same thing.</em></h1>
         <p class="lead" data-i="hero_p">Write what you feel like doing: a run, a coffee, a game night. WEYVA matches you with people who want the same thing, near you.</p>
         <div class="cta">
-          <a class="badge play" href="https://play.google.com/store/apps/details?id=com.rork.weyva&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dhero" target="_blank" rel="noopener"><img class="badge-img" src="assets/badge_en.png" alt="Get it on Google Play" width="150" height="58"></a>
+          <a class="badge play" href="https://play.google.com/store/apps/details?id=com.rork.weyva&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dhero" target="_blank" rel="noopener"><img class="badge-img" src="/assets/badge_en.png" alt="Get it on Google Play" width="150" height="58"></a>
           <a class="watch" href="#film"><span aria-hidden="true">▶</span><b data-i="hero_watch">Watch the 15-second film</b></a>
         </div>
         <p class="note" data-i="hero_note">Adults only (18+) · Available on Android</p>
       </div>
       <div class="hero-art">
-        <img src="assets/01_hero.webp" data-slot="01_hero" alt="Four friends walking and laughing along a riverside promenade at golden hour" width="1600" height="900">
+        <img src="/assets/01_hero.webp" data-slot="01_hero" alt="Four friends walking and laughing along a riverside promenade at golden hour" width="1600" height="900">
         <div class="ticket" aria-hidden="true"><i data-i="ticket_tag">It's a match</i><b data-i="ticket_t">Morning run · 07:30</b><small data-i="ticket_s">4 people going · by the river</small></div>
       </div>
     </div>
@@ -199,7 +217,7 @@ footer{padding-block:56px 40px;color:var(--mist);font-size:.92rem}
 
   <section class="alt">
     <div class="wrap split">
-      <img src="assets/02_bored.webp" data-slot="02_bored" alt="A young man alone on the sofa scrolling his phone while it is sunny outside" loading="lazy" width="900" height="675">
+      <img src="/assets/02_bored.webp" data-slot="02_bored" alt="A young man alone on the sofa scrolling his phone while it is sunny outside" loading="lazy" width="900" height="675">
       <div class="txt">
         <span class="eyebrow" data-i="prob_eyebrow">Sound familiar?</span>
         <h2 data-i="prob_h2">Another evening of endless scrolling?</h2>
@@ -216,15 +234,15 @@ footer{padding-block:56px 40px;color:var(--mist);font-size:.92rem}
       </div>
       <div class="steps">
         <article class="step reveal">
-          <img src="assets/03_ask.webp" data-slot="03_ask" alt="A young man choosing an activity on his phone in a cozy café" loading="lazy" width="600" height="600">
+          <img src="/assets/03_ask.webp" data-slot="03_ask" alt="A young man choosing an activity on his phone in a cozy café" loading="lazy" width="600" height="600">
           <div><span class="n">01</span><h3 data-i="s1_t">Say it</h3><p data-i="s1_p">Pick an activity and a time. Coffee at six? A sunrise run? One sentence is enough.</p></div>
         </article>
         <article class="step reveal">
-          <img src="assets/04_match.webp" data-slot="04_match" alt="Two people waving to each other in a park" loading="lazy" width="600" height="600">
+          <img src="/assets/04_match.webp" data-slot="04_match" alt="Two people waving to each other in a park" loading="lazy" width="600" height="600">
           <div><span class="n">02</span><h3 data-i="s2_t">Get matched</h3><p data-i="s2_p">People who want the same thing see your plan and ask to join. You decide who comes.</p></div>
         </article>
         <article class="step reveal">
-          <img src="assets/05_do.webp" data-slot="05_do" alt="Four friends laughing over a board game at a café table" loading="lazy" width="600" height="600">
+          <img src="/assets/05_do.webp" data-slot="05_do" alt="Four friends laughing over a board game at a café table" loading="lazy" width="600" height="600">
           <div><span class="n">03</span><h3 data-i="s3_t">Go do it</h3><p data-i="s3_p">Meet in a public place, chat inside the plan, share the photos afterwards.</p></div>
         </article>
       </div>
@@ -238,7 +256,7 @@ footer{padding-block:56px 40px;color:var(--mist);font-size:.92rem}
         <h2 data-i="solo_h2">Not ready for people yet? Start with yourself.</h2>
         <p class="lead" data-i="solo_p">Every day WEYVA suggests one small step just for you: a 15-minute walk by the river, a café you have never tried, a short run. When you feel like company, tap “Find someone to do it with”.</p>
       </div>
-      <img src="assets/06_solo.webp" data-slot="06_solo" alt="A man jogging alone by the river at sunset" loading="lazy" width="900" height="675">
+      <img src="/assets/06_solo.webp" data-slot="06_solo" alt="A man jogging alone by the river at sunset" loading="lazy" width="900" height="675">
     </div>
   </section>
 
@@ -249,16 +267,14 @@ footer{padding-block:56px 40px;color:var(--mist);font-size:.92rem}
         <h2 data-i="act_h2">Whatever you feel like doing</h2>
         <p class="lead" data-i="act_p">Daytime meetups, evening plans, workshops, or simply asking for a hand.</p>
       </div>
-      <div class="chips" data-i="chips" data-html>
-        <span>Coffee</span><span>Walking</span><span>Running</span><span>Cinema</span><span>Food discovery</span><span>Concerts</span><span>Game night</span><span>Cycling</span><span>Photography</span><span>Language practice</span><span>Workshops</span><span>Helping out</span>
-      </div>
-      <img class="collage reveal" src="assets/07_activities.webp" data-slot="07_activities" alt="Six small scenes: coffee, running, cinema, game night, hiking and a cooking workshop" loading="lazy" width="1200" height="675">
+      <div class="chips" data-i="chips" data-html><span>Coffee</span><span>Walking</span><span>Running</span><span>Cinema</span><span>Food discovery</span><span>Concerts</span><span>Game night</span><span>Cycling</span><span>Photography</span><span>Language practice</span><span>Workshops</span><span>Helping out</span></div>
+      <img class="collage reveal" src="/assets/07_activities.webp" data-slot="07_activities" alt="Six small scenes: coffee, running, cinema, game night, hiking and a cooking workshop" loading="lazy" width="1200" height="675">
     </div>
   </section>
 
   <section id="film" class="alt">
     <div class="wrap film">
-      <div class="phone"><video src="assets/film.mp4" poster="assets/film_poster.jpg" controls playsinline preload="none" aria-label="WEYVA short film"></video></div>
+      <div class="phone"><video src="/assets/film.mp4" poster="/assets/film_poster.jpg" controls playsinline preload="none" aria-label="WEYVA short film"></video></div>
       <div class="txt" style="display:grid;gap:18px">
         <span class="eyebrow" data-i="film_eyebrow">The film</span>
         <h2 data-i="film_h2">Day one alone. Day two together.</h2>
@@ -272,16 +288,14 @@ footer{padding-block:56px 40px;color:var(--mist);font-size:.92rem}
       <div class="txt">
         <span class="eyebrow" data-i="safe_eyebrow">Safety</span>
         <h2 data-i="safe_h2">Made for real-life meetups</h2>
-        <ul class="safe-list" data-i="safe_list" data-html>
-          <li>Adults only: WEYVA is for people aged 18 and over.</li>
+        <ul class="safe-list" data-i="safe_list" data-html><li>Adults only: WEYVA is for people aged 18 and over.</li>
           <li>You approve who joins your plan.</li>
           <li>Show the meeting place only to people in your plan.</li>
           <li>Block or report anyone in one tap.</li>
-          <li>Delete your account and your data inside the app, anytime.</li>
-        </ul>
+          <li>Delete your account and your data inside the app, anytime.</li></ul>
         <p class="tip" data-i="safe_tip">For first meetups, choose busy public places and tell someone you trust about your plan.</p>
       </div>
-      <img src="assets/08_safety.webp" data-slot="08_safety" alt="A bright, busy café where a small group of friends meets" loading="lazy" width="900" height="675">
+      <img src="/assets/08_safety.webp" data-slot="08_safety" alt="A bright, busy café where a small group of friends meets" loading="lazy" width="900" height="675">
     </div>
   </section>
 
@@ -300,13 +314,13 @@ footer{padding-block:56px 40px;color:var(--mist);font-size:.92rem}
   <section>
     <div class="wrap final">
       <div class="final-in">
-        <img src="assets/09_final.webp" data-slot="09_final" alt="Friends on a rooftop looking at the city lights at night" loading="lazy" width="1200" height="675">
+        <img src="/assets/09_final.webp" data-slot="09_final" alt="Friends on a rooftop looking at the city lights at night" loading="lazy" width="1200" height="675">
         <div class="final-copy">
           <div class="t">
             <h2 data-i="fin_h2">Your next plan starts with one sentence.</h2>
-            <div class="cta"><a class="badge play" href="https://play.google.com/store/apps/details?id=com.rork.weyva&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dfooter" target="_blank" rel="noopener"><img class="badge-img" src="assets/badge_en.png" alt="Get it on Google Play" width="150" height="58"></a></div>
+            <div class="cta"><a class="badge play" href="https://play.google.com/store/apps/details?id=com.rork.weyva&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dfooter" target="_blank" rel="noopener"><img class="badge-img" src="/assets/badge_en.png" alt="Get it on Google Play" width="150" height="58"></a></div>
           </div>
-          <div class="qr"><img src="assets/qr.png" alt="QR code to download WEYVA on Google Play" width="120" height="120"><span data-i="qr">Scan to download</span></div>
+          <div class="qr"><img src="/assets/qr.png" alt="QR code to download WEYVA on Google Play" width="120" height="120"><span data-i="qr">Scan to download</span></div>
         </div>
       </div>
     </div>
@@ -323,57 +337,21 @@ footer{padding-block:56px 40px;color:var(--mist);font-size:.92rem}
       <a href="https://ozelegitimram-max.github.io/rork-weyva/child-safety/" target="_blank" rel="noopener" data-i="f_child">Child safety</a>
     </nav>
   </div>
-</footer>
+<div class="wrap"><nav class="langs-foot" aria-label="Language"><a href="/" hreflang="en" lang="en" data-l="en" aria-current="page">English</a><a href="/de/" hreflang="de" lang="de" data-l="de">Deutsch</a><a href="/fr/" hreflang="fr" lang="fr" data-l="fr">Français</a><a href="/es/" hreflang="es" lang="es" data-l="es">Español</a><a href="/it/" hreflang="it" lang="it" data-l="it">Italiano</a><a href="/nl/" hreflang="nl" lang="nl" data-l="nl">Nederlands</a><a href="/pt/" hreflang="pt" lang="pt" data-l="pt">Português</a><a href="/sv/" hreflang="sv" lang="sv" data-l="sv">Svenska</a><a href="/pl/" hreflang="pl" lang="pl" data-l="pl">Polski</a><a href="/ja/" hreflang="ja" lang="ja" data-l="ja">日本語</a><a href="/ko/" hreflang="ko" lang="ko" data-l="ko">한국어</a><a href="/tr/" hreflang="tr" lang="tr" data-l="tr">Türkçe</a></nav></div></footer>
 
 <script>
 (function(){
-const TR={
- nav_how:"Nasıl çalışır",nav_act:"Etkinlikler",nav_safe:"Güvenlik",nav_faq:"SSS",get:"Uygulamayı indir",
- hero_eyebrow:"Google Play'de ücretsiz · 22 dil",
- hero_h1:'Canın mı sıkılıyor? Yakınında <em class="c">aynı şeyi isteyen biri var.</em>',
- hero_p:"Ne yapmak istediğini yaz: koşu, kahve, oyun gecesi. WEYVA seni aynı şeyi isteyen, yakınındaki insanlarla buluşturur.",
- hero_watch:"15 saniyelik filmi izle",hero_note:"Sadece yetişkinler (18+) · Android'de",
- ticket_tag:"Eşleştiniz",ticket_t:"Sabah koşusu · 07:30",ticket_s:"4 kişi katılıyor · nehir kenarı",
- prob_eyebrow:"Tanıdık geldi mi?",prob_h2:"Yine sonsuz kaydırmayla geçen bir akşam mı?",
- prob_p:"Arkadaşlar meşgul, planlar suya düşüyor, boşluğu telefon dolduruyor. Oysa birkaç sokak ötede biri koşu arkadaşı, kutu oyunu partneri ya da sinema için bir eşlikçi arıyor.",
- how_eyebrow:"Nasıl çalışır",how_h2:"Kanepeden plana üç adım",
- s1_t:"Söyle",s1_p:"Bir etkinlik ve saat seç. Altıda kahve mi? Gün doğumunda koşu mu? Tek cümle yeter.",
- s2_t:"Eşleş",s2_p:"Aynı şeyi isteyenler planını görür ve katılmak ister. Kimin geleceğine sen karar verirsin.",
- s3_t:"Yap",s3_p:"Kalabalık bir yerde buluşun, plan içinden yazışın, sonra fotoğrafları paylaşın.",
- solo_eyebrow:"Kendi hızında",solo_h2:"Henüz insanlara hazır değil misin? Kendinle başla.",
- solo_p:"WEYVA her gün sana özel küçük bir adım önerir: nehir kenarında 15 dakikalık yürüyüş, hiç gitmediğin bir kafe, kısa bir koşu. Eşlik istediğinde “Birlikte yapacak birini bul”a dokun.",
- act_eyebrow:"Etkinlikler",act_h2:"Canın ne istiyorsa",act_p:"Gündüz buluşmaları, akşam planları, atölyeler ya da sadece bir yardım eli.",
- chips:"<span>Kahve</span><span>Yürüyüş</span><span>Koşu</span><span>Sinema</span><span>Lezzet keşfi</span><span>Konser</span><span>Oyun gecesi</span><span>Bisiklet</span><span>Fotoğraf</span><span>Dil pratiği</span><span>Atölyeler</span><span>Yardımlaşma</span>",
- film_eyebrow:"Film",film_h2:"İlk gün tek başına. İkinci gün birlikte.",
- film_p:"Leo evde sıkılıyor. WEYVA onu nehir kenarında kısa bir koşuya çıkarıyor. Ertesi sabah üç yeni arkadaşla koşuyor ve kimse yalnız koşmuyor.",
- safe_eyebrow:"Güvenlik",safe_h2:"Gerçek buluşmalar için tasarlandı",
- safe_list:"<li>Sadece yetişkinler: WEYVA 18 yaş ve üzeri içindir.</li><li>Planına kimin katılacağını sen onaylarsın.</li><li>Buluşma yerini sadece plandakilere gösterebilirsin.</li><li>Rahatsız eden herkesi tek dokunuşla engelle ya da bildir.</li><li>Hesabını ve verilerini istediğin an uygulamanın içinden sil.</li>",
- safe_tip:"İlk buluşmalarda kalabalık, herkese açık yerler seç ve planını güvendiğin birine söyle.",
- faq_eyebrow:"Sorular",faq_h2:"Bilmekte fayda var",
- q1:"WEYVA ücretsiz mi?",a1:"İndirmek ve başlamak ücretsiz. WEYVA Plus her şeyi açar ve 3 gün ücretsiz denenir. İstediğin an Google Play'den iptal edebilirsin.",
- q2:"WEYVA kimler için?",a2:"Kaydırmaktan fazlasını isteyen yetişkinler için: yeni bir koşu rotası, bir oyun gecesi ekibi, bir atölye, yeni biriyle bir kahve ya da bir komşuya yardım eli. WEYVA'da insanlarla birlikte bir şey yaparak tanışırsın.",
- q3:"Nerede çalışıyor?",a3:"Her yerde. Uygulama 22 dil konuşuyor ve sana yakın planları ve yerleri gösteriyor.",
- q4:"iPhone sürümü var mı?",a4:"WEYVA şu an Google Play üzerinden Android'de.",
- fin_h2:"Bir sonraki planın tek bir cümleyle başlar.",qr:"Okut ve indir",contact:"İletişim",
- f_priv:"Gizlilik",f_terms:"Koşullar",f_del:"Hesabı sil",f_child:"Çocuk güvenliği"
-};
-const EN={};
-document.querySelectorAll('[data-i]').forEach(el=>{EN[el.dataset.i]=el.hasAttribute('data-html')?el.innerHTML:el.textContent;});
-function set(l){
-  const d=l==='tr'?TR:EN;
-  document.querySelectorAll('[data-i]').forEach(el=>{const v=d[el.dataset.i];if(v==null)return;if(el.hasAttribute('data-html'))el.innerHTML=v;else el.textContent=v;});
-  document.querySelectorAll('.badge-img').forEach(i=>{i.src='assets/badge_'+(l==='tr'?'tr':'en')+'.png';i.alt=l==='tr'?"Google Play'den alın":'Get it on Google Play';});
-  document.documentElement.lang=l;
-  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===l)));
-  try{localStorage.setItem('weyva_lang',l)}catch(e){}
-}
-document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>set(b.dataset.l)));
-let l=null;try{l=localStorage.getItem('weyva_lang')}catch(e){}
-if(!l)l=(navigator.language||'en').toLowerCase().startsWith('tr')?'tr':'en';
-if(l==='tr')set('tr');
+var S=["de", "fr", "es", "it", "nl", "pt", "sv", "pl", "ja", "ko", "tr"],cur="en";
+function store(v){try{localStorage.setItem('weyva_lang',v)}catch(e){}}
+var sel=document.getElementById('langsel');
+if(sel)sel.addEventListener('change',function(){store(sel.value);location.href=sel.value==='en'?'/':'/'+sel.value+'/';});
+document.querySelectorAll('.langs-foot a').forEach(function(a){a.addEventListener('click',function(){store(a.dataset.l)})});
+if(cur==='en'&&location.pathname==='/'){var saved=null;try{saved=localStorage.getItem('weyva_lang')}catch(e){}
+ if(!saved){var ls=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'en']);
+  for(var k=0;k<ls.length;k++){var c=String(ls[k]).toLowerCase().slice(0,2);if(c==='nb'||c==='nn')c='no';if(c==='en')break;if(S.indexOf(c)>-1){location.replace('/'+c+'/'+location.hash);return}}}}
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pre');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
-  document.querySelectorAll('.reveal').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('pre');io.observe(el)}});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.remove('pre');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){if(el.getBoundingClientRect().top>innerHeight){el.classList.add('pre');io.observe(el)}});
 }
 })();
 </script>
